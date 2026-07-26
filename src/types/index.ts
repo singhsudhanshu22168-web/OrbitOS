@@ -254,6 +254,61 @@ export interface Job {
   skills: string[];
 }
 
+// ── DevOrbit: Communities, Venues & Digital Twin ───────────────────────
+export type CommunityCategory =
+  | "tech"
+  | "design"
+  | "startup"
+  | "opensource"
+  | "ai-ml"
+  | "web3"
+  | "gamedev"
+  | "student";
+
+export interface Community {
+  id: string;
+  name: string;
+  description: string;
+  category: CommunityCategory;
+  memberCount: number;
+  city: string;
+  tags: string[];
+  color: string;
+  activeHackathons: number;
+  growth: number;
+  joined: boolean;
+}
+
+export type VenueType = "knowledge-hub" | "workshop-space" | "coworking" | "auditorium";
+
+export interface Venue {
+  id: string;
+  name: string;
+  type: VenueType;
+  city: string;
+  address: string;
+  capacity: number;
+  amenities: string[];
+  rating: number;
+  pricePerDay: number;
+  availableSlots: string[];
+}
+
+export type HackathonTwinStatus = "draft" | "scheduled" | "live" | "completed";
+
+export interface DigitalTwinHackathon {
+  id: string;
+  communityId: string;
+  title: string;
+  theme: string;
+  date: string;
+  venueId: string;
+  teamSize: number;
+  expectedParticipants: number;
+  status: HackathonTwinStatus;
+  invitedMemberIds: string[];
+}
+
 // ── Response envelope ─────────────────────────────────────────────────
 export interface ApiResponse<T> {
   data: T;

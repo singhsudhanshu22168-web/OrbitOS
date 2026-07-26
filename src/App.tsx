@@ -17,6 +17,7 @@ import Projects from "@/pages/Projects";
 import Skills from "@/pages/Skills";
 import Analytics from "@/pages/Analytics";
 import Career from "@/pages/Career";
+import DevOrbit from "@/pages/DevOrbit";
 import Agents from "@/pages/Agents";
 import Leaderboard from "@/pages/Leaderboard";
 import Settings from "@/pages/Settings";
@@ -50,6 +51,7 @@ function AnimatedRoutes() {
             <Route path="/skills" element={<Skills />} />
             <Route path="/analytics" element={<Analytics />} />
             <Route path="/career" element={<Career />} />
+            <Route path="/devorbit" element={<DevOrbit />} />
             <Route path="/agents" element={<Agents />} />
             <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/settings" element={<Settings />} />
